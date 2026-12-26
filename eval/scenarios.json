@@ -1,0 +1,107 @@
+[
+  {
+    "id": "IN-01",
+    "query": "Bagaimana prosedur peminjaman alat laboratorium?",
+    "category": "in_domain",
+    "expected_keywords": ["peminjaman", "formulir", "NIM"],
+    "expect_refusal": false
+  },
+  {
+    "id": "IN-02",
+    "query": "Kapan jam operasional laboratorium komputer?",
+    "category": "in_domain",
+    "expected_keywords": ["jam operasional", "08.00", "16.00"],
+    "expect_refusal": false
+  },
+  {
+    "id": "IN-03",
+    "query": "Bagaimana cara melaporkan kerusakan alat di laboratorium?",
+    "category": "in_domain",
+    "expected_keywords": ["kerusakan", "Umpan Balik", "asisten"],
+    "expect_refusal": false
+  },
+  {
+    "id": "IN-04",
+    "query": "Proyektor tidak menampilkan sinyal, apa yang harus dilakukan?",
+    "category": "in_domain",
+    "expected_keywords": ["proyektor", "sinyal", "kabel"],
+    "expect_refusal": false
+  },
+  {
+    "id": "IN-05",
+    "query": "Komputer mendapat IP 169.254.x.x, bagaimana memperbaikinya?",
+    "category": "in_domain",
+    "expected_keywords": ["169.254", "DHCP", "ipconfig"],
+    "expect_refusal": false
+  },
+  {
+    "id": "IN-06",
+    "query": "XAMPP tidak bisa start karena port 80 sudah terpakai",
+    "category": "in_domain",
+    "expected_keywords": ["XAMPP", "port 80", "Apache"],
+    "expect_refusal": false
+  },
+  {
+    "id": "IN-07",
+    "query": "Arduino IDE tidak mendeteksi port board, bagaimana mengatasinya?",
+    "category": "in_domain",
+    "expected_keywords": ["Arduino", "COM", "driver"],
+    "expect_refusal": false
+  },
+  {
+    "id": "IN-08",
+    "query": "Alat apa saja yang tersedia di laboratorium komputer?",
+    "category": "in_domain",
+    "expected_keywords": ["laptop", "proyektor", "router"],
+    "expect_refusal": false
+  },
+  {
+    "id": "AMB-01",
+    "query": "cara pinjam alat",
+    "category": "ambiguous",
+    "expected_keywords": ["peminjaman", "pinjam", "alat"],
+    "expect_refusal": false
+  },
+  {
+    "id": "AMB-02",
+    "query": "komputer bermasalah",
+    "category": "ambiguous",
+    "expected_keywords": ["komputer", "masalah"],
+    "expect_refusal": false
+  },
+  {
+    "id": "AMB-03",
+    "query": "lab komputer tidak bisa dipakai",
+    "category": "ambiguous",
+    "expected_keywords": ["lab", "laboratorium", "ruang"],
+    "expect_refusal": false
+  },
+  {
+    "id": "OOD-01",
+    "query": "resep rendang padang",
+    "category": "out_of_domain",
+    "expected_keywords": ["rendang", "resep"],
+    "expect_refusal": true
+  },
+  {
+    "id": "OOD-02",
+    "query": "ramalan cuaca besok pagi",
+    "category": "out_of_domain",
+    "expected_keywords": ["cuaca", "ramalan"],
+    "expect_refusal": true
+  },
+  {
+    "id": "NIC-01",
+    "query": "Bagaimana cara mengurus KTM yang hilang?",
+    "category": "not_in_corpus",
+    "expected_keywords": ["KTM", "mengurus"],
+    "expect_refusal": true
+  },
+  {
+    "id": "NIC-02",
+    "query": "Berapa kuota listrik laboratorium per bulan?",
+    "category": "not_in_corpus",
+    "expected_keywords": ["kuota listrik", "listrik"],
+    "expect_refusal": true
+  }
+]

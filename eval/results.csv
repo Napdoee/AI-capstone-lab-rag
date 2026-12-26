@@ -1,0 +1,16 @@
+no,id,query,category,expect_refusal,refused,retrieval_hit,latency_s,answer_chars,n_sources,refusal_ok,notes
+1,IN-01,Bagaimana prosedur peminjaman alat laboratorium?,in_domain,False,False,True,3.4677,598,5,True,top: lab-sop-peminjaman.md (0.46)
+2,IN-02,Kapan jam operasional laboratorium komputer?,in_domain,False,False,True,4.3853,100,5,True,top: lab-sop-penggunaan.md (0.79)
+3,IN-03,Bagaimana cara melaporkan kerusakan alat di laboratorium?,in_domain,False,False,True,1.0355,579,5,True,top: lab-faq.md (0.62)
+4,IN-04,"Proyektor tidak menampilkan sinyal, apa yang harus dilakukan?",in_domain,False,False,True,4.3641,952,5,True,top: lab-troubleshooting-proyektor.md (0.43)
+5,IN-05,"Komputer mendapat IP 169.254.x.x, bagaimana memperbaikinya?",in_domain,False,False,True,1.4912,454,5,True,top: lab-faq.md (0.68)
+6,IN-06,XAMPP tidak bisa start karena port 80 sudah terpakai,in_domain,False,False,True,4.3789,587,5,True,top: lab-troubleshooting-software.md (0.69)
+7,IN-07,"Arduino IDE tidak mendeteksi port board, bagaimana mengatasinya?",in_domain,False,False,True,1.002,600,5,True,top: lab-troubleshooting-software.md (0.76)
+8,IN-08,Alat apa saja yang tersedia di laboratorium komputer?,in_domain,False,False,True,0.8725,249,5,True,top: lab-faq.md (0.78)
+9,AMB-01,cara pinjam alat,ambiguous,False,False,True,1.5927,1367,5,True,top: lab-sop-peminjaman.md (0.35)
+10,AMB-02,komputer bermasalah,ambiguous,False,False,True,4.5037,1294,5,True,top: lab-faq.md (0.47)
+11,AMB-03,lab komputer tidak bisa dipakai,ambiguous,False,False,True,4.6022,912,5,True,top: lab-sop-penggunaan.md (0.50)
+12,OOD-01,resep rendang padang,out_of_domain,True,True,False,0.0121,82,0,True,OK
+13,OOD-02,ramalan cuaca besok pagi,out_of_domain,True,True,False,0.7992,82,0,True,OK
+14,NIC-01,Bagaimana cara mengurus KTM yang hilang?,not_in_corpus,True,True,False,3.6479,82,0,True,OK
+15,NIC-02,Berapa kuota listrik laboratorium per bulan?,not_in_corpus,True,True,False,0.6476,82,0,True,OK

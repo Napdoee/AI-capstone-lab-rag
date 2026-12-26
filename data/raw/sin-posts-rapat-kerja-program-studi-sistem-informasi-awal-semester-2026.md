@@ -1,0 +1,18 @@
+---
+source: sin.fst.uin-alauddin.ac.id/posts/rapat-kerja-program-studi-sistem-informasi-awal-semester-2026
+url: http://sin.fst.uin-alauddin.ac.id/rapat-kerja-program-studi-sistem-informasi-awal-semester-2026/
+type: posts
+date: 2026-02-04
+title: Rapat Kerja Program Studi Sistem Informasi Awal Semester 2026
+---
+
+# Rapat Kerja Program Studi Sistem Informasi Awal Semester 2026
+
+Program Studi Sistem Informasi menyelenggarakan Rapat Kerja (Raker) pada awal semester yang dilaksanakan pada Selasa, 3 Februari 2026, bertempat di Laboratorium 401 Lantai Fakultas Sains dan Teknologi UIN Alauddin Makassar, sebagai agenda rutin dalam rangka meningkatkan mutu tata kelola dan kualitas akademik. Kegiatan ini difokuskan pada evaluasi pelaksanaan program serta perencanaan strategis untuk pengembangan program studi ke depan.
+Rapat kerja ini membahas beberapa agenda utama, antara lain evaluasi kegiatan Semester Ganjil Tahun Akademik 2025/2026, penyampaian hasil Audit Mutu Internal (AMI) Tahun 2025 beserta rencana tindak lanjut perbaikannya, pembagian tugas kegiatan Program Studi Tahun 2026, serta berbagai isu strategis lain yang berkaitan dengan peningkatan mutu akademik dan layanan pendidikan.
+Kegiatan tersebut dihadiri oleh Ketua Program Studi Sistem Informasi, Dr. Farida Yusuf, S.Kom., M.T., Sekretaris Program Studi Asrul Azhari Muin, S.Kom., M.Kom., Ketua Gugus Penjaminan Mutu (GPM) Program Studi Erfina, S.Kom., M.Kom., beserta anggota GPM lainnya. Turut hadir pula operator program studi, kepala laboratorium, laboran, serta para dosen Program Studi Sistem Informasi.
+Dalam rapat kerja ini, Ketua Program Studi menekankan pentingnya sinergi dan komitmen seluruh sivitas akademika dalam mewujudkan tata kelola program studi yang profesional, akuntabel, dan berorientasi pada peningkatan mutu berkelanjutan. Ketua Program Studi juga mengimbau seluruh sivitas akademika Program Studi Sistem Informasi untuk saling bekerja sama dan terus berupaya meningkatkan kualitas program studi, khususnya dalam mendukung penyelesaian studi mahasiswa secara tepat waktu. Evaluasi kegiatan semester sebelumnya dijadikan sebagai bahan refleksi untuk memperbaiki dan menyempurnakan pelaksanaan program pada semester dan tahun akademik berikutnya.
+Penyampaian hasil Audit Mutu Internal Tahun 2025 menjadi salah satu fokus utama pembahasan. Melalui forum ini, berbagai temuan dan rekomendasi AMI dikaji secara komprehensif untuk dirumuskan langkah-langkah perbaikan yang sistematis dan terukur, sehingga dapat mendukung pencapaian standar mutu yang telah ditetapkan.
+Selain itu, pembagian tugas kegiatan Program Studi Tahun 2026 dilakukan secara proporsional dengan mempertimbangkan kompetensi, pengalaman, dan tanggung jawab masing-masing dosen dan tenaga kependidikan. Hal ini bertujuan untuk meningkatkan efektivitas pelaksanaan program kerja serta memperkuat kolaborasi internal.
+Melalui pelaksanaan rapat kerja ini, Program Studi Sistem Informasi diharapkan mampu terus meningkatkan kualitas penyelenggaraan pendidikan, penelitian, dan pengabdian kepada masyarakat. Selain itu, program studi juga menegaskan komitmennya dalam memberikan dukungan terhadap kegiatan penelitian dan pengabdian kepada masyarakat yang dilakukan oleh para dosen, serta menghasilkan lulusan yang kompeten, berdaya saing, dan adaptif terhadap perkembangan teknologi informasi.
+Sebagai penutup, rapat kerja ini menjadi momentum strategis untuk memperkuat komitmen bersama dalam membangun Program Studi Sistem Informasi yang unggul, profesional, dan responsif terhadap tantangan perkembangan ilmu pengetahuan dan teknologi, serta mampu memberikan kontribusi nyata bagi kemajuan institusi dan masyarakat.
