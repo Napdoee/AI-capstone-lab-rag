@@ -44,7 +44,16 @@ def _get_collection():
         import chromadb
 
         client = chromadb.PersistentClient(path=str(config.CHROMA_DIR))
-        _collection = client.get_collection(config.COLLECTION_NAME)
+        try:
+            _collection = client.get_collection(config.COLLECTION_NAME)
+        except Exception:
+            # Fresh clone or clean deploy: build the vector store on first use.
+            import ingest
+
+            chunks, _ = ingest.build_chunks()
+            ingest.ingest(chunks)
+            client = chromadb.PersistentClient(path=str(config.CHROMA_DIR))
+            _collection = client.get_collection(config.COLLECTION_NAME)
     return _collection
 
 

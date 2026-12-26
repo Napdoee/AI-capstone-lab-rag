@@ -34,6 +34,13 @@ def kb_stats() -> dict:
 st.set_page_config(page_title="Asisten Laboratorium Komputer", layout="centered")
 
 answer_fn = get_retriever()
+
+# Build the vector store on first use when the deployed app ships without chroma_db.
+import rag  # noqa: E402
+
+with st.spinner("Menyiapkan basis pengetahuan..."):
+    rag._get_collection()
+
 stats = kb_stats()
 
 with st.sidebar:

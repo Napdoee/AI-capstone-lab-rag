@@ -8,6 +8,13 @@ ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / ".env")
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
+if not GEMINI_API_KEY:
+    try:  # Streamlit Cloud exposes secrets via st.secrets, not as env vars
+        import streamlit as st
+
+        GEMINI_API_KEY = str(st.secrets.get("GEMINI_API_KEY", "")).strip()
+    except Exception:
+        pass
 LLM_MODEL = os.getenv("LLM_MODEL", "gemini-3.5-flash-lite").strip()
 EMBED_MODEL = os.getenv("EMBED_MODEL", "gemini-embedding-001").strip()
 

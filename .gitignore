@@ -3,5 +3,4 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-chroma_db/
-data/chunks.jsonl
+# chroma_db/ and data/chunks.jsonl are committed so a deployed app starts without re-ingesting
